@@ -1,8 +1,0 @@
-flowchart TD
-    A[Cliente / Swagger] --> B[Routes]
-    B --> C[Services]
-    C --> D[Repositories]
-    D --> E[(PostgreSQL en Neon)]
-    F[Schemas] -. valida entrada y salida .-> B
-    G[Models] -. representa tablas .-> D
-    H[Database] -. conexión SQLAlchemy .-> E
