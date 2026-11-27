@@ -16,7 +16,10 @@ app.include_router(reuniones.router)
 
 @app.get("/", tags=["Inicio"])
 def inicio():
-    return {"mensaje": "API de reuniones funcionando", "documentacion": "/docs"}
+    return {
+        "mensaje": "API de reuniones funcionando",
+        "documentacion": "/docs"
+    }
 
 @app.get("/salud", tags=["Inicio"])
 def salud():

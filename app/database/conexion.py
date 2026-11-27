@@ -1,8 +1,15 @@
 import os
+from dotenv import load_dotenv
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, DeclarativeBase
 
-DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./desarrollo.db")
+# Cargar las variables del archivo .env
+load_dotenv()
+
+DATABASE_URL = os.getenv(
+    "DATABASE_URL",
+    "sqlite:///./desarrollo.db"
+)
 
 # Neon entrega normalmente una URL postgres:// o postgresql://.
 if DATABASE_URL.startswith("postgres://"):
